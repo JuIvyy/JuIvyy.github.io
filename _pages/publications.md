@@ -21,9 +21,24 @@ page_class: page--home page--pubs
   <h2 class="pub-year">2026</h2>
   <div class="pub-list">
 
+    <article class="pub-card reveal" data-topics="occupancy">
+      <div class="pub-card__image">
+        <img src="/assets/about/legooccpp.jpg" alt="LegoOcc++ thumbnail" loading="lazy">
+        <span class="pub-card__venue">arXiv 2026</span>
+      </div>
+      <div class="pub-card__body">
+        <h3 class="pub-card__title"><a href="https://arxiv.org/abs/2610.34093">LegoOcc++: Towards Consistent Open-Vocabulary 3D Occupancy Prediction</a></h3>
+        <p class="pub-card__authors"><a href="https://scholar.google.com/citations?user=FZ3jPs4AAAAJ"><strong>C. Zhou</strong></a>, <a href="https://scholar.google.com.hk/citations?user=B588EyYAAAAJ">Y. Luo</a>, <a href="https://github.com/hanzhang-tech">H. Zhang</a>, <a href="https://scholar.google.com/citations?user=i3Lr8_8AAAAJ">Z. Jiang</a>, <a href="https://scholar.google.com/citations?user=OqlY-98AAAAJ">C. Chen</a></p>
+        <p class="pub-card__meta"><em>arXiv preprint, 2026</em></p>
+        <div class="pub-card__links">
+          <a class="pub-btn" href="https://arxiv.org/abs/2610.34093"><i class="fas fa-file-pdf"></i> Paper</a>
+        </div>
+      </div>
+    </article>
+
     <article class="pub-card reveal" data-topics="world-model">
-      <div class="pub-card__image pub-card__image--placeholder">
-        <span class="pub-card__acronym">UniNav</span>
+      <div class="pub-card__image">
+        <img src="/assets/about/uninav.jpg" alt="UniNav thumbnail" loading="lazy">
         <span class="pub-card__venue">arXiv 2026</span>
       </div>
       <div class="pub-card__body">
@@ -37,8 +52,8 @@ page_class: page--home page--pubs
     </article>
 
     <article class="pub-card reveal" data-topics="occupancy">
-      <div class="pub-card__image pub-card__image--placeholder">
-        <span class="pub-card__acronym">GPOcc++</span>
+      <div class="pub-card__image">
+        <img src="/assets/about/gpoccpp.jpg" alt="GPOcc++ thumbnail" loading="lazy">
         <span class="pub-card__venue">arXiv 2026</span>
       </div>
       <div class="pub-card__body">

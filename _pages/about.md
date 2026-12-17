@@ -11,9 +11,10 @@ redirect_from:
 
 <h1 id="about-me" class="section-title"><i class="fas fa-user"></i> About Me</h1>
 
-<p class="reveal">Hi, I am <span class="accent-text">Changqing Zhou</span> (JuIvyy). I work on <strong>3D vision</strong>, <strong>world models</strong> and <strong>agents</strong>.</p>
-
-<p class="about-contact reveal"><i class="fas fa-envelope"></i> <a href="mailto:czhou149@connect.hkust-gz.edu.cn">czhou149@connect.hkust-gz.edu.cn</a></p>
+<div class="about-card reveal">
+  <p>👋 Hi, I am <span class="accent-text">Changqing Zhou</span> (JuIvyy). I work on <strong>3D vision</strong>, <strong>world models</strong> and <strong>agents</strong>.</p>
+  <p class="about-contact"><i class="fas fa-envelope"></i> <a href="mailto:czhou149@connect.hkust-gz.edu.cn">czhou149@connect.hkust-gz.edu.cn</a></p>
+</div>
 
 <h1 id="research" class="section-title"><i class="fas fa-microscope"></i> Research</h1>
 
@@ -38,12 +39,15 @@ redirect_from:
 <h1 id="news" class="section-title"><i class="fas fa-fire"></i> News</h1>
 
 <ul class="news-list">
-  <li class="news-item reveal"><span class="news-date">2026.08</span><span class="news-text">We released <a href="https://arxiv.org/abs/2608.03244">UniNav</a>.</span></li>
-  <li class="news-item reveal"><span class="news-date">2026.07</span><span class="news-text">We released <a href="https://arxiv.org/abs/2607.13481">GPOcc++</a>.</span></li>
-  <li class="news-item reveal"><span class="news-date">Accepted</span><span class="news-text"><a href="https://arxiv.org/abs/2506.13553">RelTopo</a> is accepted at <span class="news-venue">KDD 2026</span>.</span></li>
-  <li class="news-item reveal"><span class="news-date">Accepted</span><span class="news-text"><a href="https://the-masses.github.io/freeocc-web/">FreeOcc</a> is accepted at <span class="news-venue">RSS 2026</span>.</span></li>
-  <li class="news-item reveal"><span class="news-date">Accepted</span><span class="news-text"><a href="https://juivyy.github.io/legoocc/">LegoOcc</a> is accepted at <span class="news-venue">CVPR 2026</span> as an <span class="tag-oral">Oral</span> presentation, and selected as an <span class="tag-oral">Award Candidate</span>.</span></li>
-  <li class="news-item reveal"><span class="news-date">Accepted</span><span class="news-text"><a href="/gpocc/">GPOcc</a> is accepted at <span class="news-venue">CVPR 2026</span>.</span></li>
+  <li class="news-item reveal"><span class="news-date news-date--accepted">Accepted</span><span class="news-text">🎉 Two papers are accepted at <span class="news-venue">ICLR 2027</span>.</span></li>
+  <li class="news-item reveal"><span class="news-date news-date--accepted">Accepted</span><span class="news-text">🎉 One paper is accepted at <span class="news-venue">AAAI 2027</span>.</span></li>
+  <li class="news-item reveal"><span class="news-date">2026.10</span><span class="news-text">🚀 We released <a href="https://arxiv.org/abs/2610.34093">LegoOcc++</a>.</span></li>
+  <li class="news-item reveal"><span class="news-date">2026.08</span><span class="news-text">🚀 We released <a href="https://arxiv.org/abs/2608.03244">UniNav</a>.</span></li>
+  <li class="news-item reveal"><span class="news-date">2026.07</span><span class="news-text">🚀 We released <a href="https://arxiv.org/abs/2607.13481">GPOcc++</a>.</span></li>
+  <li class="news-item reveal"><span class="news-date news-date--accepted">Accepted</span><span class="news-text">🎉 <a href="https://arxiv.org/abs/2506.13553">RelTopo</a> is accepted at <span class="news-venue">KDD 2026</span>.</span></li>
+  <li class="news-item reveal"><span class="news-date news-date--accepted">Accepted</span><span class="news-text">🎉 <a href="https://the-masses.github.io/freeocc-web/">FreeOcc</a> is accepted at <span class="news-venue">RSS 2026</span>.</span></li>
+  <li class="news-item reveal"><span class="news-date news-date--accepted">Accepted</span><span class="news-text">🎉 <a href="https://juivyy.github.io/legoocc/">LegoOcc</a> is accepted at <span class="news-venue">CVPR 2026</span> as an <span class="tag-oral">Oral</span> presentation, and selected as an <span class="tag-oral">Award Candidate</span> 🏆.</span></li>
+  <li class="news-item reveal"><span class="news-date news-date--accepted">Accepted</span><span class="news-text">🎉 <a href="/gpocc/">GPOcc</a> is accepted at <span class="news-venue">CVPR 2026</span>.</span></li>
 </ul>
 
 <h1 id="publications" class="section-title"><i class="fas fa-file-lines"></i> Selected Publications</h1>
@@ -59,9 +63,24 @@ redirect_from:
 </div>
 
 <div class="pub-list">
+  <article class="pub-card reveal" data-topics="occupancy">
+    <div class="pub-card__image">
+      <img src="/assets/about/legooccpp.jpg" alt="LegoOcc++ thumbnail" loading="lazy">
+      <span class="pub-card__venue">arXiv 2026</span>
+    </div>
+    <div class="pub-card__body">
+      <h3 class="pub-card__title"><a href="https://arxiv.org/abs/2610.34093">LegoOcc++: Towards Consistent Open-Vocabulary 3D Occupancy Prediction</a></h3>
+      <p class="pub-card__authors"><strong>C. Zhou</strong>, Y. Luo, H. Zhang, Z. Jiang, C. Chen</p>
+      <p class="pub-card__meta"><em>arXiv preprint, 2026</em></p>
+      <div class="pub-card__links">
+        <a class="pub-btn" href="https://arxiv.org/abs/2610.34093"><i class="fas fa-file-pdf"></i> Paper</a>
+      </div>
+    </div>
+  </article>
+
   <article class="pub-card reveal" data-topics="world-model">
-    <div class="pub-card__image pub-card__image--placeholder">
-      <span class="pub-card__acronym">UniNav</span>
+    <div class="pub-card__image">
+      <img src="/assets/about/uninav.jpg" alt="UniNav thumbnail" loading="lazy">
       <span class="pub-card__venue">arXiv 2026</span>
     </div>
     <div class="pub-card__body">
@@ -75,8 +94,8 @@ redirect_from:
   </article>
 
   <article class="pub-card reveal" data-topics="occupancy">
-    <div class="pub-card__image pub-card__image--placeholder">
-      <span class="pub-card__acronym">GPOcc++</span>
+    <div class="pub-card__image">
+      <img src="/assets/about/gpoccpp.jpg" alt="GPOcc++ thumbnail" loading="lazy">
       <span class="pub-card__venue">arXiv 2026</span>
     </div>
     <div class="pub-card__body">
